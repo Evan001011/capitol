@@ -1641,6 +1641,14 @@
     "imageSrc": "/gallery/screenshots/recGMWzedvoALJ3Wb.webp"
   },
   {
+    "recordId": "DragonSenseiGuy-townhall-live",
+    "projectName": "TownHall Live",
+    "demoUrl": "https://github.com/DragonSenseiGuy/townhall-live",
+    "codeUrl": "https://github.com/DragonSenseiGuy/townhall-live",
+    "githubUsername": "DragonSenseiGuy",
+    "imageSrc": "/gallery/screenshots/DragonSenseiGuy-townhall-live.webp"
+  },
+  {
     "recordId": "sohan-bhat-taro",
     "projectName": "Taro",
     "demoUrl": "https://trytaro.vercel.app",
@@ -1648,7 +1656,7 @@
     "githubUsername": "sohan-bhat",
     "imageSrc": "/gallery/screenshots/sohan-bhat-taro.png"
   },
-  }
+  {
     "recordId": "BradUrbiz-Lodestone",
     "projectName": "Lodestone",
     "demoUrl": "https://lodestone-nav.onrender.com/",
