@@ -1641,6 +1641,14 @@
     "imageSrc": "/gallery/screenshots/recGMWzedvoALJ3Wb.webp"
   },
   {
+    "recordId": "recVisionPal",
+    "projectName": "VisionPal",
+    "demoUrl": "https://www.youtube.com/watch?v=ypnIDG4tyd8",
+    "codeUrl": "https://github.com/lego-guy/VisionPal",
+    "githubUsername": "lego-guy",
+    "imageSrc": "/gallery/screenshots/recVisionPal.webp"
+  },
+  {
     "recordId": "nc1b-iris-checks",
     "projectName": "Iris Checks",
     "demoUrl": "https://irischecks.app",
