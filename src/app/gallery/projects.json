@@ -1641,6 +1641,14 @@
     "imageSrc": "/gallery/screenshots/recGMWzedvoALJ3Wb.webp"
   },
   {
+    "recordId": "SaanviRA-synergyhubs",
+    "projectName": "SynergyHubs",
+    "demoUrl": "https://synergyhubs.org",
+    "codeUrl": "https://github.com/SaanviRA/synergyhubs",
+    "githubUsername": "SaanviRA",
+    "imageSrc": "/gallery/screenshots/SaanviRA-synergyhubs.webp"
+  },
+  {
     "recordId": "Arav-Pandey-Basketball-AI",
     "projectName": "Basketball AI",
     "demoUrl": "https://basketballai.netlify.app/",
